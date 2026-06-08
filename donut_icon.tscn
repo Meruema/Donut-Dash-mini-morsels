@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cb5x2cvav4vlo"]
+
+[ext_resource type="Texture2D" uid="uid://b04h2hacjt2bh" path="res://assets/plain donut.png" id="1_ur4da"]
+[ext_resource type="Script" uid="uid://b3imxekb1yj52" path="res://donut_icon.gd" id="1_ut8hh"]
+
+[node name="DonutIcon" type="Node2D" unique_id=700220201]
+script = ExtResource("1_ut8hh")
+
+[node name="DonutSprite" type="Sprite2D" parent="." unique_id=1061190898]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_ur4da")
+
+[node name="SyrupSprite" type="Sprite2D" parent="." unique_id=390548359]
+scale = Vector2(0.5, 0.5)
+
+[node name="ToppingSprite" type="Sprite2D" parent="." unique_id=423793124]
+scale = Vector2(0.5, 0.5)

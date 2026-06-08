@@ -1,0 +1,244 @@
+[gd_scene format=3 uid="uid://b2n6t25ex347"]
+
+[ext_resource type="Script" uid="uid://bujjffrdj46u6" path="res://table_scene.gd" id="1_u7gne"]
+[ext_resource type="Texture2D" uid="uid://dj60lv31ymbp" path="res://assets/donut box.png" id="2_xx00p"]
+[ext_resource type="Texture2D" uid="uid://cb7fe5t4ry1yx" path="res://assets/Take out box.png" id="3_vp2qx"]
+[ext_resource type="Texture2D" uid="uid://b04h2hacjt2bh" path="res://assets/plain donut.png" id="4_4dv27"]
+[ext_resource type="Texture2D" uid="uid://ckaxvvqwy8nae" path="res://assets/Strawberry syrup.png" id="5_vn5mm"]
+[ext_resource type="Texture2D" uid="uid://tbfp00jajiiw" path="res://assets/Chocolate syrup.png" id="6_wpiav"]
+[ext_resource type="Texture2D" uid="uid://hmkdy1leh6p4" path="res://assets/Caramel syrup.png" id="7_c52h4"]
+[ext_resource type="Texture2D" uid="uid://hgklyq8e5pxh" path="res://assets/Marshmallow container.png" id="8_ytuth"]
+[ext_resource type="Texture2D" uid="uid://q0ignuw227s6" path="res://assets/Sprinkles container.png" id="9_s8k5c"]
+[ext_resource type="Texture2D" uid="uid://balssowr8whej" path="res://assets/Oreo container.png" id="10_oe0mc"]
+[ext_resource type="Texture2D" uid="uid://bppf5pymke0l" path="res://assets/TrashCan.png" id="12_4dv27"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u7gne"]
+size = Vector2(605.25, 346.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pp44f"]
+size = Vector2(527, 204.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vqvwb"]
+size = Vector2(256, 231)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_libbl"]
+size = Vector2(115.0625, 126)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dolw3"]
+size = Vector2(133.125, 177.375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnmml"]
+size = Vector2(121.625, 158.9375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4trja"]
+size = Vector2(100.5, 173.4375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1piec"]
+size = Vector2(98.25, 165.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aj76b"]
+size = Vector2(100.25, 183.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vp2qx"]
+size = Vector2(154, 107.625)
+
+[node name="TableScene" type="Node2D" unique_id=1332037519]
+script = ExtResource("1_u7gne")
+
+[node name="DonutBox" type="Area2D" parent="." unique_id=1002349353]
+
+[node name="Sprite2D" type="Sprite2D" parent="DonutBox" unique_id=1245447649]
+position = Vector2(1655.9999, 691)
+scale = Vector2(1.351062, 1.1718125)
+texture = ExtResource("2_xx00p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DonutBox" unique_id=982775296]
+position = Vector2(1646.375, 684.75)
+shape = SubResource("RectangleShape2D_u7gne")
+
+[node name="TakeOutBox" type="Area2D" parent="." unique_id=1088574482]
+
+[node name="Sprite2D" type="Sprite2D" parent="TakeOutBox" unique_id=1983286217]
+position = Vector2(291, 881.9094)
+scale = Vector2(1.0166665, 1.0606039)
+texture = ExtResource("3_vp2qx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TakeOutBox" unique_id=854940160]
+position = Vector2(297.5, 876.875)
+shape = SubResource("RectangleShape2D_pp44f")
+
+[node name="DonutSlot1" type="Sprite2D" parent="TakeOutBox" unique_id=1992936160]
+visible = false
+position = Vector2(184.736, 828.02795)
+scale = Vector2(1.3791249, 1.3129379)
+texture = ExtResource("4_4dv27")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot1" unique_id=1606799804]
+visible = false
+
+[node name="ToppingOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot1" unique_id=2082801905]
+visible = false
+
+[node name="DonutSlot2" type="Sprite2D" parent="TakeOutBox" unique_id=829335260]
+visible = false
+position = Vector2(319.346, 828.5)
+scale = Vector2(1.3695939, 1.2890624)
+texture = ExtResource("4_4dv27")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot2" unique_id=1037421326]
+visible = false
+
+[node name="ToppingOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot2" unique_id=1270674589]
+visible = false
+
+[node name="DonutSlot3" type="Sprite2D" parent="TakeOutBox" unique_id=818674988]
+visible = false
+position = Vector2(453.99997, 828)
+scale = Vector2(1.371, 1.329)
+texture = ExtResource("4_4dv27")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot3" unique_id=894894821]
+visible = false
+
+[node name="ToppingOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot3" unique_id=1236762251]
+visible = false
+
+[node name="DonutSlot4" type="Sprite2D" parent="TakeOutBox" unique_id=1518413045]
+visible = false
+position = Vector2(135.12799, 903.31604)
+scale = Vector2(1.451125, 1.3486872)
+texture = ExtResource("4_4dv27")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot4" unique_id=1757130200]
+
+[node name="ToppingOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot4" unique_id=1616929596]
+
+[node name="DonutSlot5" type="Sprite2D" parent="TakeOutBox" unique_id=1513228980]
+visible = false
+position = Vector2(278.00003, 907)
+scale = Vector2(1.5136718, 1.2968752)
+texture = ExtResource("4_4dv27")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot5" unique_id=547116369]
+
+[node name="ToppingOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot5" unique_id=1659081444]
+
+[node name="DonutSlot6" type="Sprite2D" parent="TakeOutBox" unique_id=1416798115]
+visible = false
+position = Vector2(404.00003, 910)
+scale = Vector2(1.419953, 1.2734998)
+texture = ExtResource("4_4dv27")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot6" unique_id=1512013080]
+
+[node name="ToppingOverlay" type="Sprite2D" parent="TakeOutBox/DonutSlot6" unique_id=1028213698]
+
+[node name="DonutBase" type="Area2D" parent="." unique_id=485388594]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="DonutBase" unique_id=326780523]
+position = Vector2(992, 806)
+scale = Vector2(2.324, 2.326)
+texture = ExtResource("4_4dv27")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DonutBase" unique_id=448919309]
+position = Vector2(993, 807)
+shape = SubResource("RectangleShape2D_vqvwb")
+
+[node name="SyrupOverlay" type="Sprite2D" parent="DonutBase" unique_id=469526525]
+position = Vector2(993, 806)
+scale = Vector2(2.324, 2.324)
+
+[node name="ToppingOverlay" type="Sprite2D" parent="DonutBase" unique_id=1099249621]
+position = Vector2(993, 806)
+scale = Vector2(2.324, 2.324)
+
+[node name="Topping_Marshmallow" type="Area2D" parent="." unique_id=255914970]
+
+[node name="Sprite2D" type="Sprite2D" parent="Topping_Marshmallow" unique_id=1703732004]
+position = Vector2(344, 387)
+scale = Vector2(0.8910417, 0.8489583)
+texture = ExtResource("8_ytuth")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Topping_Marshmallow" unique_id=1913240537]
+position = Vector2(330.46875, 406)
+shape = SubResource("RectangleShape2D_libbl")
+
+[node name="Topping_Sprinkles" type="Area2D" parent="." unique_id=1200134804]
+
+[node name="Sprite2D" type="Sprite2D" parent="Topping_Sprinkles" unique_id=514431060]
+position = Vector2(501.00006, 382)
+scale = Vector2(0.9596874, 0.89322925)
+texture = ExtResource("9_s8k5c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Topping_Sprinkles" unique_id=1539388499]
+position = Vector2(487.4375, 383.6875)
+shape = SubResource("RectangleShape2D_dolw3")
+
+[node name="Topping_Oreo" type="Area2D" parent="." unique_id=1064300053]
+
+[node name="Sprite2D" type="Sprite2D" parent="Topping_Oreo" unique_id=43479971]
+position = Vector2(195.00002, 397.8828)
+scale = Vector2(0.9619791, 0.9058855)
+texture = ExtResource("10_oe0mc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Topping_Oreo" unique_id=1594467462]
+position = Vector2(175.1875, 397.46875)
+shape = SubResource("RectangleShape2D_tnmml")
+
+[node name="SyrupBottle_Caramel" type="Area2D" parent="." unique_id=1799765118]
+
+[node name="Sprite2D" type="Sprite2D" parent="SyrupBottle_Caramel" unique_id=2090223091]
+position = Vector2(329, 624.00006)
+scale = Vector2(1.1291665, 1.0066664)
+texture = ExtResource("7_c52h4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SyrupBottle_Caramel" unique_id=2017013185]
+position = Vector2(329.75, 634.71875)
+shape = SubResource("RectangleShape2D_4trja")
+
+[node name="SyrupBottle_Chocolate" type="Area2D" parent="." unique_id=657280181]
+
+[node name="Sprite2D" type="Sprite2D" parent="SyrupBottle_Chocolate" unique_id=867899014]
+position = Vector2(457.00006, 622)
+scale = Vector2(1.1299999, 1.0266666)
+texture = ExtResource("6_wpiav")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SyrupBottle_Chocolate" unique_id=1547245870]
+position = Vector2(460.875, 632.75)
+shape = SubResource("RectangleShape2D_1piec")
+
+[node name="SyrupBottle_Strawberry" type="Area2D" parent="." unique_id=1148959314]
+
+[node name="Sprite2D" type="Sprite2D" parent="SyrupBottle_Strawberry" unique_id=1701831212]
+position = Vector2(197, 630)
+scale = Vector2(1.1075, 1.0640622)
+texture = ExtResource("5_vn5mm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SyrupBottle_Strawberry" unique_id=1798078800]
+position = Vector2(199.875, 631.875)
+shape = SubResource("RectangleShape2D_aj76b")
+
+[node name="OrderValidator" type="Node" parent="." unique_id=2059151153]
+
+[node name="TrashCan" type="Area2D" parent="." unique_id=944669881]
+
+[node name="Sprite2D" type="Sprite2D" parent="TrashCan" unique_id=1130486663]
+position = Vector2(1872, 979.99994)
+scale = Vector2(0.5812496, 0.5246874)
+texture = ExtResource("12_4dv27")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TrashCan" unique_id=1119389200]
+position = Vector2(1872, 981.8125)
+shape = SubResource("RectangleShape2D_vp2qx")
+
+[connection signal="input_event" from="DonutBox" to="." method="_on_donut_box_input_event"]
+[connection signal="input_event" from="TakeOutBox" to="." method="_on_take_out_box_input_event"]
+[connection signal="input_event" from="DonutBase" to="." method="_on_donut_base_input_event"]
+[connection signal="input_event" from="Topping_Marshmallow" to="." method="_on_topping_marshmallow_input_event"]
+[connection signal="input_event" from="Topping_Sprinkles" to="." method="_on_topping_sprinkles_input_event"]
+[connection signal="input_event" from="Topping_Oreo" to="." method="_on_topping_oreo_input_event"]
+[connection signal="input_event" from="SyrupBottle_Caramel" to="." method="_on_syrup_bottle_caramel_input_event"]
+[connection signal="input_event" from="SyrupBottle_Chocolate" to="." method="_on_syrup_bottle_chocolate_input_event"]
+[connection signal="input_event" from="SyrupBottle_Strawberry" to="." method="_on_syrup_bottle_strawberry_input_event"]
+[connection signal="input_event" from="TrashCan" to="." method="_on_trash_can_input_event"]

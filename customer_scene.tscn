@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://c1jburv8doa31"]
+
+[ext_resource type="Script" uid="uid://cnokh1k0vyqyu" path="res://customer_scene.gd" id="1_wxjnn"]
+[ext_resource type="Texture2D" uid="uid://buva7b66tkkxp" path="res://assets/Customer angry.png" id="2_ned2i"]
+[ext_resource type="Texture2D" uid="uid://chpttdp67blfg" path="res://assets/Customer happy.png" id="3_ngr8g"]
+[ext_resource type="Texture2D" uid="uid://cacgpvqbnaaox" path="res://assets/girl_angry.png" id="3_two0n"]
+[ext_resource type="Texture2D" uid="uid://dtukj5soivnxw" path="res://assets/Customer idle.png" id="4_nxkk5"]
+[ext_resource type="Texture2D" uid="uid://dwrpy083x83mh" path="res://assets/girl_happy.png" id="4_wvd2q"]
+[ext_resource type="Texture2D" uid="uid://c27dyg2mdn43l" path="res://assets/girl_idle.png" id="5_e0a32"]
+[ext_resource type="Texture2D" uid="uid://wbajy4386ng5" path="res://assets/Untitled design.png" id="5_ngr8g"]
+[ext_resource type="Texture2D" uid="uid://ne62o0jhrrhk" path="res://assets/Order timer bar.png" id="6_nxkk5"]
+[ext_resource type="Texture2D" uid="uid://bh617qretvirx" path="res://assets/kid_angry.png" id="8_0f436"]
+[ext_resource type="Texture2D" uid="uid://dd2lo7c6gr5e6" path="res://assets/kid_happy.png" id="9_cv70o"]
+[ext_resource type="Texture2D" uid="uid://djgbhpqsk2aa0" path="res://assets/kid_idle.png" id="10_w78ro"]
+[ext_resource type="AudioStream" uid="uid://cfqbk36lkb3hf" path="res://assets/PabiliMan.mp3" id="13_w78ro"]
+[ext_resource type="AudioStream" uid="uid://cdh7rpuckcwfd" path="res://assets/HappyMan.mp3" id="14_pghta"]
+[ext_resource type="AudioStream" uid="uid://cbfhl4441njxw" path="res://assets/PabiliGirl.mp3" id="15_epxop"]
+[ext_resource type="AudioStream" uid="uid://dgsxchjdu4q0u" path="res://assets/HappyGirl.mp3" id="16_ymfu6"]
+[ext_resource type="AudioStream" uid="uid://cvxjxftfulnvw" path="res://assets/PabiliKid.mp3" id="17_wei16"]
+[ext_resource type="AudioStream" uid="uid://q5o2s8yfjx0k" path="res://assets/HappyKid.mp3" id="18_2e50s"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wxjnn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ned2i")
+}],
+"loop": true,
+"name": &"angry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_two0n")
+}],
+"loop": true,
+"name": &"girl_angry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_wvd2q")
+}],
+"loop": true,
+"name": &"girl_happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_e0a32")
+}],
+"loop": true,
+"name": &"girl_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ngr8g")
+}],
+"loop": true,
+"name": &"happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_nxkk5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_0f436")
+}],
+"loop": true,
+"name": &"kid_angry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_cv70o")
+}],
+"loop": true,
+"name": &"kid_happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_w78ro")
+}],
+"loop": true,
+"name": &"kid_idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_amvia"]
+
+[node name="CustomerScene" type="Node2D" unique_id=1790634260]
+script = ExtResource("1_wxjnn")
+
+[node name="CustomerCharacter" type="AnimatedSprite2D" parent="." unique_id=1678553419]
+visible = false
+position = Vector2(969, 474)
+scale = Vector2(0.9740003, 0.82666665)
+sprite_frames = SubResource("SpriteFrames_wxjnn")
+animation = &"kid_angry"
+
+[node name="OrderBubble" type="Sprite2D" parent="." unique_id=434409432]
+visible = false
+position = Vector2(1272, 196)
+scale = Vector2(1.0822916, 1.1108335)
+texture = ExtResource("5_ngr8g")
+
+[node name="DonutGrid" type="Node2D" parent="OrderBubble" unique_id=1521182392]
+position = Vector2(2.7718582, -31.507874)
+
+[node name="OrderTimerBar" type="Sprite2D" parent="." unique_id=501689772]
+visible = false
+position = Vector2(1091, 204.99998)
+scale = Vector2(0.62000006, 0.305)
+texture = ExtResource("6_nxkk5")
+centered = false
+
+[node name="CustomerTimer" type="Timer" parent="." unique_id=1715639573]
+wait_time = 20.0
+
+[node name="CoinReward" type="AnimatedSprite2D" parent="." unique_id=1453758051]
+visible = false
+position = Vector2(537, 139)
+sprite_frames = SubResource("SpriteFrames_amvia")
+
+[node name="PabiliMan" type="AudioStreamPlayer" parent="." unique_id=1953538660]
+stream = ExtResource("13_w78ro")
+
+[node name="HappyMan" type="AudioStreamPlayer" parent="." unique_id=404390793]
+stream = ExtResource("14_pghta")
+
+[node name="PabiliGirl" type="AudioStreamPlayer" parent="." unique_id=608625145]
+stream = ExtResource("15_epxop")
+
+[node name="HappyGirl" type="AudioStreamPlayer" parent="." unique_id=581784650]
+stream = ExtResource("16_ymfu6")
+
+[node name="PabiliKid" type="AudioStreamPlayer" parent="." unique_id=137056560]
+stream = ExtResource("17_wei16")
+
+[node name="HappyKid" type="AudioStreamPlayer" parent="." unique_id=328913153]
+stream = ExtResource("18_2e50s")
+
+[connection signal="timeout" from="CustomerTimer" to="." method="_on_customer_timer_timeout"]
